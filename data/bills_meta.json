@@ -1,0 +1,16 @@
+{
+ "updated": "2026-12-25T15:07:39+00:00",
+ "current_congress": 119,
+ "api_listed_sponsored": 926,
+ "api_listed_cosponsored": 5318,
+ "amendments_skipped": 887,
+ "bills_known": 5357,
+ "bills_complete": 5357,
+ "withdrawn_cosponsorships_excluded": 0,
+ "sponsored": 640,
+ "cosponsored": 4717,
+ "with_crs_summary": 4807,
+ "fetched_this_run": 94,
+ "api_calls_this_run": 295,
+ "finished": true
+}
